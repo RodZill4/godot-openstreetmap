@@ -28,6 +28,10 @@ meshes="*res://addons/openstreetmap/global/meshes.gd"
 window/size/width=1280
 window/size/height=720
 
+[filesystem]
+
+import/blender/enabled=false
+
 [input]
 
 jump={

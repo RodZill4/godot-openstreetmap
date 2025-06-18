@@ -1,9 +1,8 @@
-[gd_scene load_steps=2 format=2]
+[gd_scene load_steps=2 format=3 uid="uid://j06phrtv5ba2"]
 
-[ext_resource path="res://addons/openstreetmap/zones_poly.gd" type="Script" id=1]
+[ext_resource type="Script" path="res://addons/openstreetmap/zones_poly.gd" id="1"]
 
 [node name="MeshInstance" type="MeshInstance" index="0"]
-
 layers = 1
 material_override = null
 cast_shadow = 1
@@ -15,8 +14,6 @@ lod_max_distance = 0.0
 lod_max_hysteresis = 0.0
 mesh = null
 skeleton = NodePath("..")
-script = ExtResource( 1 )
+script = ExtResource("1")
 material = null
 height = 0.001
-
-

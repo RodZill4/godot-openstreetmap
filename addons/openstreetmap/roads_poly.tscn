@@ -1,9 +1,8 @@
-[gd_scene load_steps=2 format=2]
+[gd_scene load_steps=2 format=3 uid="uid://dfdqr6dmyjj3o"]
 
-[ext_resource path="res://addons/openstreetmap/roads_poly.gd" type="Script" id=1]
+[ext_resource type="Script" path="res://addons/openstreetmap/roads_poly.gd" id="1"]
 
 [node name="MeshInstance" type="MeshInstance"]
-
 layers = 1
 material_override = null
 cast_shadow = 1
@@ -15,10 +14,8 @@ lod_max_distance = 0.0
 lod_max_hysteresis = 0.0
 mesh = null
 skeleton = NodePath("..")
-script = ExtResource( 1 )
+script = ExtResource("1")
 material = null
 lane_width = 1.5
 border_width = 0
 road_height = 0.001
-
-

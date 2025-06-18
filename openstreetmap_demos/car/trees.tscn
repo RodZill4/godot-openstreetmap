@@ -1,11 +1,8 @@
-[gd_scene load_steps=4 format=2]
+[gd_scene load_steps=4 format=3 uid="uid://d4m7y6udl2h6n"]
 
-[ext_resource path="res://addons/openstreetmap/objects.tscn" type="PackedScene" id=1]
-[ext_resource path="res://openstreetmap_demos/car/objects/foliage/tree_maple.tscn" type="PackedScene" id=2]
-[ext_resource path="res://openstreetmap_demos/car/objects/foliage/tree_oak.tscn" type="PackedScene" id=3]
+[ext_resource type="PackedScene" uid="uid://fwue6tc6841o" path="res://addons/openstreetmap/objects.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://b3r7yxe1ghkc" path="res://openstreetmap_demos/car/objects/foliage/tree_maple.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://c2q8s8jg52lhe" path="res://openstreetmap_demos/car/objects/foliage/tree_oak.tscn" id="3"]
 
-[node name="Spatial" instance=ExtResource( 1 )]
-
-scenes = [ ExtResource( 2 ), ExtResource( 3 ) ]
-
-
+[node name="Spatial" instance=ExtResource("1")]
+scenes = [ExtResource("2"), ExtResource("3")]

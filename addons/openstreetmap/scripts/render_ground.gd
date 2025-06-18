@@ -22,7 +22,7 @@ class TerrainMap:
 		for i in range(image_size):
 			image[i] = 0
 	
-	func _get(x, y):
+	func _get_1(x, y):
 		if x >= 0 && x < IMAGE_SIZE && y >= 0 && y < IMAGE_SIZE:
 			x = int(x)
 			y = int(y)
@@ -30,10 +30,10 @@ class TerrainMap:
 		else:
 			return TERRAIN_NONE
 
-	func get(x, y):
-		return _get(int(x * IMAGE_SIZE / osm.TILE_SIZE), int(y * IMAGE_SIZE / osm.TILE_SIZE))
+	func get_2(x, y):
+		return _get_1(int(x * IMAGE_SIZE / osm.TILE_SIZE), int(y * IMAGE_SIZE / osm.TILE_SIZE))
 
-	func _set(x, y, c):
+	func _set_1(x, y, c):
 		if x >= 0 && x < IMAGE_SIZE && y >= 0 && y < IMAGE_SIZE:
 			var i = y*(IMAGE_SIZE >> 3)+(x>>3)
 			var d = (x&7)*2
@@ -52,7 +52,7 @@ class TerrainMap:
 			x2 = IMAGE_SIZE-1
 		if x1 <= x2:
 			for x in range(x1, x2+1):
-				_set(x, y, c)
+				_set_1(x, y, c)
 	
 	func _trapezoid(xa1, xa2, ya, xb1, xb2, yb, color):
 		var dy = yb - ya
@@ -98,7 +98,7 @@ class TerrainMap:
 		_draw_triangle(ip1, ip2, ip3, color)
 	
 	func draw_polygon(polygon, color):
-		var indices = Geometry.triangulate_polygon(polygon)
+		var indices = Geometry2D.triangulate_polygon(polygon)
 		for i in range(0, indices.size(), 3):
 			draw_triangle(polygon[indices[i]], polygon[indices[i+1]], polygon[indices[i+2]], color)
 
@@ -130,7 +130,7 @@ func do_draw(tmap = false):
 		if tmap:
 			width += 1
 		var point_count = r.points.size()
-		var normals = PoolVector2Array()
+		var normals = PackedVector2Array()
 		for j in range(point_count):
 			normals.append(Vector2(0, 0))
 		for j in range(point_count-1):
@@ -140,7 +140,7 @@ func do_draw(tmap = false):
 		var a2
 		var n2
 		for j in range(point_count):
-			var polygon = PoolVector2Array()
+			var polygon = PackedVector2Array()
 			var a1 = r.points[j]
 			var n1 = normals[j].normalized()*width
 			if j != 0:

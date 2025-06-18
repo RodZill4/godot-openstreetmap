@@ -1,16 +1,13 @@
-[gd_scene load_steps=3 format=2]
+[gd_scene load_steps=3 format=3 uid="uid://vsiuparl1n4w"]
 
-[ext_resource path="res://addons/openstreetmap/details.tscn" type="PackedScene" id=1]
-[ext_resource path="res://openstreetmap_demos/simple/objects/grass.tres" type="ArrayMesh" id=2]
+[ext_resource type="PackedScene" uid="uid://0wrwc6ohme2r" path="res://addons/openstreetmap/details.tscn" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://dgci3b24diexr" path="res://openstreetmap_demos/simple/objects/grass.tres" id="2"]
 
-[node name="Details" instance=ExtResource( 1 )]
-
+[node name="Details" instance=ExtResource("1")]
 amount = 1
-mesh = ExtResource( 2 )
+mesh = ExtResource("2")
 spacing = 0.6
 random = 0.2
 distance = 100.0
-condition = Color( 0, 1, 0, 1 )
-condition_mask = Color( 0, 0, 0, 0 )
-
-
+condition = Color(0, 1, 0, 1)
+condition_mask = Color(0, 0, 0, 0)
