@@ -1,12 +1,9 @@
-[gd_scene load_steps=2 format=2]
+[gd_scene load_steps=2 format=3 uid="uid://b2bgd5fcixbyq"]
 
-[ext_resource path="res://addons/openstreetmap/objects.gd" type="Script" id=1]
+[ext_resource type="Script" path="res://addons/openstreetmap/objects.gd" id="1"]
 
 [node name="Spatial" type="Spatial"]
-
-script = ExtResource( 1 )
-_sections_unfolded = [ "Transform" ]
+script = ExtResource("1")
+_sections_unfolded = ["Transform"]
 object_type = 0
 model = null
-
-

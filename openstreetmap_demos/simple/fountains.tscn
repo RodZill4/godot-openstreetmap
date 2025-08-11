@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://d04fj4q3kn6iv"]
 
-[ext_resource type="PackedScene" path="res://addons/openstreetmap/objects.tscn" id="1"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/simple/objects/fountain.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://b2bgd5fcixbyq" path="res://addons/openstreetmap/objects.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bo7cj51pky4cx" path="res://openstreetmap_demos/simple/objects/fountain.tscn" id="2"]
 
 [node name="Spatial" instance=ExtResource("1")]
 object_type = 3
