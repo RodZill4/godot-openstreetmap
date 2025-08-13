@@ -7,19 +7,7 @@ size = Vector2(1, 1)
 subdivide_width = 8
 subdivide_depth = 8
 
-[node name="Ground" type="MeshInstance"]
+[node name="Ground" type="MeshInstance3D"]
 transform = Transform3D(-1, 8.74228e-08, 0, -8.74228e-08, -1, 0, 0, 0, 1, 306, 0, 306)
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = SubResource("1")
-skeleton = NodePath("..")
-material/0 = null
 script = ExtResource("1")
-_sections_unfolded = ["Transform", "material"]

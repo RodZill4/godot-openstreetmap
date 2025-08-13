@@ -1,14 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://cfmu525kvjher"]
+[gd_scene load_steps=2 format=3 uid="uid://cfmu525kvjher"]
 
 [ext_resource type="PackedScene" uid="uid://bk4kr72r4mwat" path="res://addons/openstreetmap/ground.tscn" id="1"]
-[ext_resource type="Texture2D" uid="uid://ctiatblkf6lpe" path="res://openstreetmap_demos/third_person/paper_albedo.png" id="2"]
-
-[sub_resource type="StandardMaterial3D" id="1"]
-albedo_color = Color(0.53125, 0.448372, 0.381836, 1)
-albedo_texture = ExtResource("2")
-roughness = 0.9
-uv1_scale = Vector3(300, 300, 300)
 
 [node name="Ground" instance=ExtResource("1")]
-material/0 = SubResource("1")
 use_splatmap = false

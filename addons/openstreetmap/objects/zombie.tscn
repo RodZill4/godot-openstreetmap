@@ -2,10 +2,6 @@
 
 [ext_resource type="Script" path="res://addons/openstreetmap/objects/zombie.gd" id="1"]
 
-[sub_resource type="CapsuleShape3D" id="1"]
-radius = 0.202884
-height = 1.55299
-
 [sub_resource type="Mesh" id="3"]
 resource_local_to_scene = false
 resource_name = ""
@@ -15,297 +11,238 @@ lightmap_size_hint = Vector2i(0, 0)
 length = 1.66667
 loop_mode = 1
 
-[sub_resource type="StandardMaterial3D" id="5"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wskav"]
+_data = {
+"default": SubResource("4")
+}
 
-[node name="zombie" type="Area"]
+[sub_resource type="CapsuleShape3D" id="1"]
+radius = 0.202884
+height = 1.55299
+
+[node name="zombie" type="Area3D"]
 _import_path = NodePath(".")
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-input_ray_pickable = true
-input_capture_on_drag = false
-shape_count = 1
-shapes/0/shape = SubResource("1")
-shapes/0/transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 1, 0)
-shapes/0/trigger = false
-space_override = 0
-gravity_point = false
-gravity_distance_scale = 0.0
-gravity_vec = Vector3(0, -1, 0)
-gravity = 9.8
-linear_damp = 0.1
 angular_damp = 1.0
-priority = 0.0
-monitoring = true
-monitorable = true
-collision_layer = 1
-collision_mask = 1
 script = ExtResource("1")
 
-[node name="Armature" type="Skeleton" parent="."]
+[node name="Armature" type="Skeleton3D" parent="."]
 _import_path = NodePath("Armature")
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, 0)
 bones/0/name = "Root"
 bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/0/enabled = true
-bones/0/bound_childs = []
+bones/0/position = Vector3(0, 0, 0)
+bones/0/rotation = Quaternion(0, 0, 0, 1)
+bones/0/scale = Vector3(1, 1, 1)
 bones/1/name = "BackLower"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 1.50531e-07, -8.36283e-09, 8.37575e-09, -0.05547, -0.99846, -1.50764e-07, 0.99846, -0.05547, -4.52289e-09, 1.2, -0.03)
 bones/1/enabled = true
-bones/1/bound_childs = []
+bones/1/position = Vector3(0, 0, 0)
+bones/1/rotation = Quaternion(0, 0, 0, 1)
+bones/1/scale = Vector3(1, 1, 1)
 bones/2/name = "BackUpper"
 bones/2/parent = 1
 bones/2/rest = Transform3D(1, -4.94553e-09, -5.93465e-10, 6.40871e-09, 0.984739, 0.174037, 2.55535e-08, -0.174037, 0.984739, 9.96201e-11, -6.70552e-08, -0.180278)
 bones/2/enabled = true
-bones/2/bound_childs = []
+bones/2/position = Vector3(0, 0, 0)
+bones/2/rotation = Quaternion(0, 0, 0, 1)
+bones/2/scale = Vector3(1, 1, 1)
 bones/3/name = "Head"
 bones/3/parent = 2
 bones/3/rest = Transform3D(1, 2.39309e-08, -3.98848e-09, -1.86275e-08, 0.95978, -0.280752, -4.83985e-08, 0.280752, 0.95978, -1.21306e-09, -1.3411e-07, -0.251793)
 bones/3/enabled = true
-bones/3/bound_childs = []
+bones/3/position = Vector3(0, 0, 0)
+bones/3/rotation = Quaternion(0, 0, 0, 1)
+bones/3/scale = Vector3(1, 1, 1)
 bones/4/name = "Shoulder.L"
 bones/4/parent = 2
 bones/4/rest = Transform3D(0.213763, 0.22486, -0.950654, 0.962812, 0.116094, 0.243957, 0.165221, -0.96745, -0.191681, 0.06, 0.0349492, -0.207312)
 bones/4/enabled = true
-bones/4/bound_childs = []
+bones/4/position = Vector3(0, 0, 0)
+bones/4/rotation = Quaternion(0, 0, 0, 1)
+bones/4/scale = Vector3(1, 1, 1)
 bones/5/name = "ArmUpper.L"
 bones/5/parent = 4
 bones/5/rest = Transform3D(0.985709, 0.150148, -0.0763756, -0.059792, 0.735707, 0.674656, 0.157488, -0.660448, 0.73417, 5.21541e-08, 4.76837e-07, -0.136748)
 bones/5/enabled = true
-bones/5/bound_childs = []
+bones/5/position = Vector3(0, 0, 0)
+bones/5/rotation = Quaternion(0, 0, 0, 1)
+bones/5/scale = Vector3(1, 1, 1)
 bones/6/name = "ArmLower.L"
 bones/6/parent = 5
 bones/6/rest = Transform3D(0.955968, 0.00677594, -0.293393, 0.0106635, 0.998271, 0.0578006, 0.293277, -0.0583839, 0.954243, 7.45058e-08, -1.19209e-07, -0.231085)
 bones/6/enabled = true
-bones/6/bound_childs = []
+bones/6/position = Vector3(0, 0, 0)
+bones/6/rotation = Quaternion(0, 0, 0, 1)
+bones/6/scale = Vector3(1, 1, 1)
 bones/7/name = "Shoulder.R"
 bones/7/parent = 2
 bones/7/rest = Transform3D(0.213764, -0.22486, 0.950654, -0.962812, 0.116094, 0.243957, -0.165221, -0.96745, -0.191681, -0.06, 0.0349492, -0.207312)
 bones/7/enabled = true
-bones/7/bound_childs = []
+bones/7/position = Vector3(0, 0, 0)
+bones/7/rotation = Quaternion(0, 0, 0, 1)
+bones/7/scale = Vector3(1, 1, 1)
 bones/8/name = "ArmUpper.R"
 bones/8/parent = 7
 bones/8/rest = Transform3D(0.985709, -0.150148, 0.0763756, 0.059792, 0.735707, 0.674656, -0.157488, -0.660448, 0.73417, 4.47035e-08, 5.96046e-07, -0.136748)
 bones/8/enabled = true
-bones/8/bound_childs = []
+bones/8/position = Vector3(0, 0, 0)
+bones/8/rotation = Quaternion(0, 0, 0, 1)
+bones/8/scale = Vector3(1, 1, 1)
 bones/9/name = "ArmLower.R"
 bones/9/parent = 8
 bones/9/rest = Transform3D(0.955968, -0.00677599, 0.293393, -0.0106634, 0.998271, 0.0578003, -0.293277, -0.058384, 0.954243, -1.3411e-07, -2.38419e-07, -0.231085)
 bones/9/enabled = true
-bones/9/bound_childs = []
+bones/9/position = Vector3(0, 0, 0)
+bones/9/rotation = Quaternion(0, 0, 0, 1)
+bones/9/scale = Vector3(1, 1, 1)
 bones/10/name = "Hip"
 bones/10/parent = 0
 bones/10/rest = Transform3D(1, 1.50996e-07, 0, 0, 0, 1, 1.50996e-07, -1, 0, 4.52988e-09, 1.2, -0.03)
 bones/10/enabled = true
-bones/10/bound_childs = []
+bones/10/position = Vector3(0, 0, 0)
+bones/10/rotation = Quaternion(0, 0, 0, 1)
+bones/10/scale = Vector3(1, 1, 1)
 bones/11/name = "LegUpper.L"
 bones/11/parent = 10
 bones/11/rest = Transform3D(0.998968, 0.000716333, -0.0454047, -0.000201101, 0.999935, 0.0113511, 0.0454099, -0.0113303, 0.998904, 0.09, -4.65661e-08, -0.170001)
 bones/11/enabled = true
-bones/11/bound_childs = []
+bones/11/position = Vector3(0, 0, 0)
+bones/11/rotation = Quaternion(0, 0, 0, 1)
+bones/11/scale = Vector3(1, 1, 1)
 bones/12/name = "LegLower.L"
 bones/12/parent = 11
 bones/12/rest = Transform3D(0.999966, -0.00205513, -0.00803635, 0.00116783, 0.994052, -0.108897, 0.00821233, 0.108884, 0.994021, 4.47035e-08, 3.72529e-08, -0.440482)
 bones/12/enabled = true
-bones/12/bound_childs = []
+bones/12/position = Vector3(0, 0, 0)
+bones/12/rotation = Quaternion(0, 0, 0, 1)
+bones/12/scale = Vector3(1, 1, 1)
 bones/13/name = "LegUpper.R"
 bones/13/parent = 10
 bones/13/rest = Transform3D(0.998968, -0.000716635, 0.0454047, 0.000201403, 0.999935, 0.0113512, -0.0454099, -0.0113303, 0.998904, -0.09, -7.26432e-08, -0.170001)
 bones/13/enabled = true
-bones/13/bound_childs = []
+bones/13/position = Vector3(0, 0, 0)
+bones/13/rotation = Quaternion(0, 0, 0, 1)
+bones/13/scale = Vector3(1, 1, 1)
 bones/14/name = "LegLower.R"
 bones/14/parent = 13
 bones/14/rest = Transform3D(0.999966, 0.00205513, 0.00803635, -0.00116783, 0.994052, -0.108897, -0.00821233, 0.108884, 0.994021, -4.47035e-08, 3.72529e-08, -0.440482)
 bones/14/enabled = true
-bones/14/bound_childs = []
+bones/14/position = Vector3(0, 0, 0)
+bones/14/rotation = Quaternion(0, 0, 0, 1)
+bones/14/scale = Vector3(1, 1, 1)
 bones/15/name = "IK.Ellbow.L"
 bones/15/parent = -1
 bones/15/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/15/enabled = true
-bones/15/bound_childs = []
+bones/15/position = Vector3(0, 0, 0)
+bones/15/rotation = Quaternion(0, 0, 0, 1)
+bones/15/scale = Vector3(1, 1, 1)
 bones/16/name = "IK.Knee.L"
 bones/16/parent = -1
 bones/16/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/16/enabled = true
-bones/16/bound_childs = []
+bones/16/position = Vector3(0, 0, 0)
+bones/16/rotation = Quaternion(0, 0, 0, 1)
+bones/16/scale = Vector3(1, 1, 1)
 bones/17/name = "Hand.L"
 bones/17/parent = -1
 bones/17/rest = Transform3D(-0.123091, 0.707107, -0.69631, 0.123091, 0.707107, 0.696311, 0.984732, -6.70552e-08, -0.174078, 0.44, 1.17, -0.01)
 bones/17/enabled = true
-bones/17/bound_childs = []
+bones/17/position = Vector3(0, 0, 0)
+bones/17/rotation = Quaternion(0, 0, 0, 1)
+bones/17/scale = Vector3(1, 1, 1)
 bones/18/name = "Fingers.L"
 bones/18/parent = 17
 bones/18/rest = Transform3D(0.986595, -0.113793, -0.116968, 0.159746, 0.819904, 0.549762, 0.0333435, -0.561078, 0.827091, 9.68575e-08, -5.96046e-07, -0.114891)
 bones/18/enabled = true
-bones/18/bound_childs = []
+bones/18/position = Vector3(0, 0, 0)
+bones/18/rotation = Quaternion(0, 0, 0, 1)
+bones/18/scale = Vector3(1, 1, 1)
 bones/19/name = "Foot.L"
 bones/19/parent = -1
 bones/19/rest = Transform3D(0.989767, 0.0458812, 0.135113, -0.0463058, 0.998927, 2.32831e-09, -0.134968, -0.00625652, 0.99083, 0.17, 0.0299999, 0.14)
 bones/19/enabled = true
-bones/19/bound_childs = []
+bones/19/position = Vector3(0, 0, 0)
+bones/19/rotation = Quaternion(0, 0, 0, 1)
+bones/19/scale = Vector3(1, 1, 1)
 bones/20/name = "IK.Heel.L"
 bones/20/parent = 19
 bones/20/rest = Transform3D(0.989767, -0.0463058, -0.134968, 0.0458811, 0.998927, -0.00625652, 0.135113, 4.65661e-10, 0.99083, -0.147976, -0.0368916, -0.161685)
 bones/20/enabled = true
-bones/20/bound_childs = []
+bones/20/position = Vector3(0, 0, 0)
+bones/20/rotation = Quaternion(0, 0, 0, 1)
+bones/20/scale = Vector3(1, 1, 1)
 bones/21/name = "IK.Ellbow.R"
 bones/21/parent = -1
 bones/21/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/21/enabled = true
-bones/21/bound_childs = []
+bones/21/position = Vector3(0, 0, 0)
+bones/21/rotation = Quaternion(0, 0, 0, 1)
+bones/21/scale = Vector3(1, 1, 1)
 bones/22/name = "IK.Knee.R"
 bones/22/parent = -1
 bones/22/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/22/enabled = true
-bones/22/bound_childs = []
+bones/22/position = Vector3(0, 0, 0)
+bones/22/rotation = Quaternion(0, 0, 0, 1)
+bones/22/scale = Vector3(1, 1, 1)
 bones/23/name = "Hand.R"
 bones/23/parent = -1
 bones/23/rest = Transform3D(-0.123091, -0.707107, 0.69631, -0.123091, 0.707107, 0.696311, -0.984732, -6.70552e-08, -0.174078, -0.44, 1.17, -0.01)
 bones/23/enabled = true
-bones/23/bound_childs = []
+bones/23/position = Vector3(0, 0, 0)
+bones/23/rotation = Quaternion(0, 0, 0, 1)
+bones/23/scale = Vector3(1, 1, 1)
 bones/24/name = "Fingers.R"
 bones/24/parent = 23
 bones/24/rest = Transform3D(0.986595, 0.113793, 0.116968, -0.159746, 0.819904, 0.549762, -0.0333435, -0.561078, 0.827091, -9.68575e-08, -5.96046e-07, -0.114891)
 bones/24/enabled = true
-bones/24/bound_childs = []
+bones/24/position = Vector3(0, 0, 0)
+bones/24/rotation = Quaternion(0, 0, 0, 1)
+bones/24/scale = Vector3(1, 1, 1)
 bones/25/name = "Foot.R"
 bones/25/parent = -1
 bones/25/rest = Transform3D(0.989767, -0.0458812, -0.135113, 0.0463058, 0.998927, 2.32831e-09, 0.134968, -0.00625652, 0.99083, -0.17, 0.0299999, 0.14)
 bones/25/enabled = true
-bones/25/bound_childs = []
+bones/25/position = Vector3(0, 0, 0)
+bones/25/rotation = Quaternion(0, 0, 0, 1)
+bones/25/scale = Vector3(1, 1, 1)
 bones/26/name = "IK.Heel.R"
 bones/26/parent = 25
 bones/26/rest = Transform3D(0.989767, 0.0463058, 0.134968, -0.0458811, 0.998927, -0.00625652, -0.135113, 4.65661e-10, 0.99083, 0.147976, -0.0368916, -0.161685)
 bones/26/enabled = true
-bones/26/bound_childs = []
+bones/26/position = Vector3(0, 0, 0)
+bones/26/rotation = Quaternion(0, 0, 0, 1)
+bones/26/scale = Vector3(1, 1, 1)
 
-[node name="Zombie" type="MeshInstance" parent="Armature"]
+[node name="Zombie" type="MeshInstance3D" parent="Armature"]
 _import_path = NodePath("Armature/Zombie")
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-layers = 1
-geometry/visible = true
-material_override = null
-cast_shadow = 1
-geometry/receive_shadows = true
-geometry/range_begin = 0.0
-geometry/range_end = 0.0
-extra_cull_margin = 0.0
-use_as_billboard = false
-use_as_y_billboard = false
-use_depth_scale = false
-visible_in_all_rooms = false
-use_in_baked_light = true
-geometry/baked_light_tex_id = 0
 mesh = SubResource("3")
-skeleton = NodePath("..")
-material/0 = null
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 _import_path = NodePath("AnimationPlayer")
-playback_process_mode = 1
-playback_default_blend_time = 0.0
-root_node = NodePath("..")
-anims/default = SubResource("4")
-playback/active = true
-playback/speed = 1.0
-blend_times = []
-autoplay = ""
+libraries = {
+"": SubResource("AnimationLibrary_wskav")
+}
 
-[node name="RayCast1" type="RayCast" parent="."]
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+[node name="RayCast1" type="RayCast3D" parent="."]
 transform = Transform3D(0.939693, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.939693, 0.224858, 0.815679, -0.101779)
-enabled = true
-cast_to = Vector3(5, 0, 0)
-layer_mask = 1
-type_mask = 15
 
-[node name="RayCast2" type="RayCast" parent="."]
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+[node name="RayCast2" type="RayCast3D" parent="."]
 transform = Transform3D(0.939693, 0, -0.34202, 0, 1, 0, 0.34202, 0, 0.939693, 0.224858, 0.815679, 0.115628)
-enabled = true
-cast_to = Vector3(5, 0, 0)
-layer_mask = 1
-type_mask = 15
 
-[node name="VisibilityNotifier" type="VisibilityNotifier" parent="."]
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+[node name="VisibilityNotifier" type="VisibleOnScreenNotifier3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.970416, 0)
 aabb = AABB(-0.656023, -0.955501, -0.576093, 1.31205, 1.911, 1.15219)
 
-[node name="CollisionShape" type="CollisionShape" parent="."]
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+[node name="CollisionShape" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 1, 0)
 shape = SubResource("1")
-trigger = false
-_update_shape_index = 0
 
-[node name="Particles" type="Spatial" parent="."]
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+[node name="Particles" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.920885, 0)
-layers = 1
-geometry/visible = true
-material_override = null
-cast_shadow = 0
-geometry/receive_shadows = false
-geometry/range_begin = 0.0
-geometry/range_end = 0.0
-extra_cull_margin = 0.0
-use_as_billboard = false
-use_as_y_billboard = false
-use_depth_scale = false
-visible_in_all_rooms = false
-use_in_baked_light = false
-geometry/baked_light_tex_id = 0
-material = SubResource("5")
-amount = 64
-emitting = false
-visibility = AABB(-4, -4, -4, 8, 8, 8)
-emission_extents = Vector3(0.1, 0.1, 0.1)
-emission_base_velocity = Vector3(0, 5, 0)
-emission_points = PackedVector3Array()
-gravity_normal = Vector3(0, -1, 0)
-local_coords = true
-emit_timeout = 0.5
-vars/lifetime = 1.5
-vars/spread = 0.0
-vars/gravity = 9.8
-vars/linear_vel = 0.2
-vars/angular_vel = 0.0
-vars/linear_accel = 0.0
-vars/radial_accel = 0.0
-vars/tan_accel = 0.0
-vars/damping = 0.0
-vars/initial_size = 0.1
-vars/final_size = 0.5
-vars/initial_angle = 0.0
-vars/height_from_velocity = false
-vars/height = 1.0
-vars/height_speed_scale = 0.0
-rand/lifetime = 0.0
-rand/spread = 0.0
-rand/gravity = 0.0
-rand/linear_vel = 1.0
-rand/angular_vel = 4.0
-rand/linear_accel = 0.0
-rand/radial_accel = 0.0
-rand/tan_accel = 0.0
-rand/damping = 0.0
-rand/initial_size = 0.0
-rand/final_size = 0.0
-rand/initial_angle = 0.0
-rand/height = 0.0
-rand/height_speed_scale = 0.0
-color_phases/count = 0
-phase_0/pos = 0.0
-phase_0/color = Color(1, 1, 1, 1)
-phase_1/pos = 1.0
-phase_1/color = Color(0, 0, 0, 1)
-phase_2/pos = 1.0
-phase_2/color = Color(0, 0, 0, 1)
-phase_3/pos = 1.0
-phase_3/color = Color(0, 0, 0, 1)
 
 [connection signal="body_entered" from="." to="." method="_on_zombie_body_enter"]
-[connection signal="enter_screen" from="VisibilityNotifier" to="." method="_on_enter_screen"]
-[connection signal="exit_screen" from="VisibilityNotifier" to="." method="_on_exit_screen"]

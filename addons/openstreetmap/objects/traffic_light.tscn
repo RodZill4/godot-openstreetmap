@@ -5,29 +5,8 @@ resource_local_to_scene = false
 resource_name = "Cube"
 lightmap_size_hint = Vector2i(0, 0)
 
-[node name="TrafficLight" type="Spatial"]
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+[node name="TrafficLight" type="Node3D"]
 
-[node name="MeshInstance" type="MeshInstance" parent="."]
-_import_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+[node name="MeshInstance" type="MeshInstance3D" parent="."]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
-layers = 1
-geometry/visible = true
-material_override = null
-cast_shadow = 1
-geometry/receive_shadows = true
-geometry/range_begin = 0.0
-geometry/range_end = 0.0
-extra_cull_margin = 0.0
-use_as_billboard = false
-use_as_y_billboard = false
-use_depth_scale = false
-visible_in_all_rooms = false
-use_in_baked_light = false
-geometry/baked_light_tex_id = 0
 mesh = SubResource("5")
-skeleton = NodePath("..")
-material/0 = null
-material/1 = null
-material/2 = null
-material/3 = null

@@ -9,46 +9,18 @@ ssao_intensity = 1.0
 [sub_resource type="SphereShape3D" id="2"]
 radius = 2.0
 
-[node name="Camera" type="Camera" index="0"]
+[node name="Camera" type="Camera3D"]
 transform = Transform3D(1, 0, 0, 0, 0.754954, 0.655777, 0, -0.655777, 0.754954, 11, 10, 11)
-keep_aspect = 1
-cull_mask = 1048575
 environment = SubResource("1")
-h_offset = 0.0
-v_offset = 0.0
-doppler_tracking = 0
-projection = 0
 current = true
 fov = 81.0903
-size = 1.0
 near = 0.1
 far = 300.0
 script = ExtResource("1")
-_sections_unfolded = ["Transform"]
-align = 0
 
-[node name="Area" type="Area" parent="." index="0"]
+[node name="Area" type="Area3D" parent="."]
 input_ray_pickable = false
-input_capture_on_drag = false
-space_override = 0
-gravity_point = false
-gravity_distance_scale = 0.0
-gravity_vec = Vector3(0, -1, 0)
-gravity = 9.8
-linear_damp = 0.1
 angular_damp = 1.0
-priority = 0.0
-monitoring = true
-monitorable = true
-collision_layer = 1
-collision_mask = 1
-audio_bus_override = false
-audio_bus_name = "Master"
-reverb_bus_enable = false
-reverb_bus_name = "Master"
-reverb_bus_amount = 0.0
-reverb_bus_uniformity = 0.0
 
-[node name="CollisionShape" type="CollisionShape" parent="Area" index="0"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Area"]
 shape = SubResource("2")
-disabled = false

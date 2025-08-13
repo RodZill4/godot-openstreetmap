@@ -1,8 +1,8 @@
 [gd_resource type="ShaderMaterial" load_steps=4 format=3 uid="uid://dglnlsx318rwb"]
 
 [ext_resource type="Shader" path="res://openstreetmap_demos/third_person/house_wall.gdshader" id="1_76n7c"]
-[ext_resource type="Texture2D" uid="uid://bx6pbbyig2uox" path="res://openstreetmap_demos/third_person/window.png" id="2"]
-[ext_resource type="Texture2D" uid="uid://c2kvq1m4a6ysi" path="res://openstreetmap_demos/third_person/paper_albedo.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://m43oj6gkv2k4" path="res://openstreetmap_demos/third_person/window.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ctiatblkf6lpe" path="res://openstreetmap_demos/third_person/paper_albedo.png" id="3"]
 
 [resource]
 render_priority = 0

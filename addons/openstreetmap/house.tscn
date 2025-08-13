@@ -1,31 +1,12 @@
-[gd_scene load_steps=14 format=3 uid="uid://kfsslqsq3jym"]
+[gd_scene load_steps=13 format=3 uid="uid://kfsslqsq3jym"]
 
 [ext_resource type="Material" uid="uid://dglnlsx318rwb" path="res://openstreetmap_demos/third_person/house_wall.tres" id="1"]
-[ext_resource type="Material" path="res://openstreetmap_demos/car/materials/mat_house_roof.tres" id="2"]
+[ext_resource type="Material" uid="uid://bep82fvgrkbff" path="res://openstreetmap_demos/car/materials/mat_house_roof.tres" id="2"]
 [ext_resource type="Script" path="res://addons/openstreetmap/scripts/house.gd" id="3"]
 [ext_resource type="Texture2D" uid="uid://y8rssny1v8q2" path="res://addons/openstreetmap/textures/177.JPG" id="4"]
 [ext_resource type="Texture2D" uid="uid://bgpyd48a7keqb" path="res://addons/openstreetmap/textures/177_norm.JPG" id="5"]
 
-[sub_resource type="ArrayMesh" id="1"]
-_surfaces = [{
-"aabb": AABB(-6.32303, 0, -7.65081, 14.989, 5.40001, 15.4624),
-"attribute_data": PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 160, 233, 63, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 160, 233, 63, 0, 0, 0, 0, 0, 0, 0, 64, 0, 0, 128, 63, 0, 160, 233, 63, 0, 224, 23, 64, 0, 0, 0, 0, 0, 0, 128, 63, 0, 160, 233, 63, 0, 224, 23, 64, 0, 0, 0, 64, 0, 0, 0, 0, 0, 0, 222, 63, 0, 0, 191, 62, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 222, 63, 0, 0, 191, 62, 0, 0, 0, 64, 0, 0, 128, 63, 0, 0, 222, 63, 0, 32, 40, 64, 0, 0, 0, 0, 0, 0, 128, 63, 0, 0, 222, 63, 0, 32, 40, 64, 0, 0, 0, 64, 0, 0, 0, 0, 0, 192, 131, 63, 0, 192, 32, 63, 0, 0, 0, 0, 0, 0, 0, 0, 0, 192, 131, 63, 0, 192, 32, 63, 0, 0, 0, 64, 0, 0, 128, 63, 0, 192, 131, 63, 0, 160, 251, 63, 0, 0, 0, 0, 0, 0, 128, 63, 0, 192, 131, 63, 0, 160, 251, 63, 0, 0, 0, 64, 0, 0, 0, 0, 0, 224, 164, 63, 0, 64, 119, 63, 0, 0, 0, 0, 0, 0, 0, 0, 0, 224, 164, 63, 0, 64, 119, 63, 0, 0, 0, 64, 0, 0, 0, 64, 0, 224, 164, 63, 0, 32, 138, 64, 0, 0, 0, 0, 0, 0, 0, 64, 0, 224, 164, 63, 0, 32, 138, 64, 0, 0, 0, 64, 0, 0, 0, 0, 0, 224, 162, 63, 0, 0, 162, 62, 0, 0, 0, 0, 0, 0, 0, 0, 0, 224, 162, 63, 0, 0, 162, 62, 0, 0, 0, 64, 0, 0, 64, 64, 0, 224, 162, 63, 0, 0, 169, 64, 0, 0, 0, 0, 0, 0, 64, 64, 0, 224, 162, 63, 0, 0, 169, 64, 0, 0, 0, 64, 0, 0, 0, 0, 0, 160, 157, 63, 0, 32, 144, 62, 0, 0, 0, 0, 0, 0, 0, 0, 0, 160, 157, 63, 0, 32, 144, 62, 0, 0, 0, 64, 0, 0, 64, 64, 0, 160, 157, 63, 0, 192, 162, 64, 0, 0, 0, 0, 0, 0, 64, 64, 0, 160, 157, 63, 0, 192, 162, 64, 0, 0, 0, 64, 0, 0, 0, 0, 0, 0, 149, 63, 0, 96, 176, 61, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 149, 63, 0, 96, 176, 61, 0, 0, 0, 64, 0, 0, 64, 64, 0, 0, 149, 63, 0, 32, 148, 64, 0, 0, 0, 0, 0, 0, 64, 64, 0, 0, 149, 63, 0, 32, 148, 64, 0, 0, 0, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
-"format": 34359738423,
-"material": ExtResource("1"),
-"primitive": 4,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 30,
-"vertex_data": PackedByteArray(0, 192, 146, 192, 0, 192, 172, 64, 0, 192, 143, 192, 0, 192, 146, 192, 0, 192, 172, 64, 0, 192, 143, 192, 0, 192, 146, 192, 0, 0, 0, 0, 0, 192, 143, 192, 0, 64, 202, 192, 0, 192, 172, 64, 0, 128, 158, 189, 0, 64, 202, 192, 0, 0, 0, 0, 0, 128, 158, 189, 0, 64, 202, 192, 0, 192, 172, 64, 0, 128, 158, 189, 0, 64, 202, 192, 0, 0, 0, 0, 0, 128, 158, 189, 0, 128, 50, 192, 0, 192, 172, 64, 0, 64, 46, 64, 0, 128, 50, 192, 0, 0, 0, 0, 0, 64, 46, 64, 0, 128, 50, 192, 0, 192, 172, 64, 0, 64, 46, 64, 0, 128, 50, 192, 0, 0, 0, 0, 0, 64, 46, 64, 0, 64, 138, 192, 0, 192, 172, 64, 0, 96, 157, 64, 0, 64, 138, 192, 0, 0, 0, 0, 0, 96, 157, 64, 0, 64, 138, 192, 0, 192, 172, 64, 0, 96, 157, 64, 0, 64, 138, 192, 0, 0, 0, 0, 0, 96, 157, 64, 0, 160, 220, 63, 0, 192, 172, 64, 0, 224, 249, 64, 0, 160, 220, 63, 0, 0, 0, 0, 0, 224, 249, 64, 0, 160, 220, 63, 0, 192, 172, 64, 0, 224, 249, 64, 0, 160, 220, 63, 0, 0, 0, 0, 0, 224, 249, 64, 0, 160, 10, 65, 0, 192, 172, 64, 0, 32, 54, 63, 0, 160, 10, 65, 0, 0, 0, 0, 0, 32, 54, 63, 0, 160, 10, 65, 0, 192, 172, 64, 0, 32, 54, 63, 0, 160, 10, 65, 0, 0, 0, 0, 0, 32, 54, 63, 0, 160, 123, 64, 0, 192, 172, 64, 0, 192, 244, 192, 0, 160, 123, 64, 0, 0, 0, 0, 0, 192, 244, 192, 0, 160, 123, 64, 0, 192, 172, 64, 0, 192, 244, 192, 0, 160, 123, 64, 0, 0, 0, 0, 0, 192, 244, 192, 0, 192, 146, 192, 0, 192, 172, 64, 0, 192, 143, 192, 0, 192, 146, 192, 0, 0, 0, 0, 0, 192, 143, 192, 0, 192, 146, 192, 0, 0, 0, 0, 0, 192, 143, 192, 0, 0, 0, 128, 0, 0, 0, 0, 24, 92, 255, 191, 246, 127, 0, 0, 24, 92, 255, 191, 126, 0, 0, 0, 24, 92, 255, 191, 12, 0, 0, 0, 24, 92, 255, 191, 12, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 105, 2, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 218, 214, 255, 191, 0, 0, 0, 0, 218, 214, 255, 191, 0, 0, 0, 0, 218, 214, 255, 191, 0, 0, 0, 0, 218, 214, 255, 191, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 0, 0, 237, 232, 0, 0, 0, 0, 0, 0, 237, 232, 0, 0, 0, 0, 0, 0, 237, 232, 0, 0, 0, 0, 0, 0, 237, 232, 0, 0, 0, 0, 141, 34, 255, 191, 0, 0, 0, 0, 141, 34, 255, 191, 0, 0, 0, 0, 141, 34, 255, 191, 0, 0, 0, 0, 141, 34, 255, 191, 0, 0, 0, 0, 0, 0, 0, 128, 0, 0, 0, 0)
-}, {
-"aabb": AABB(-6.32303, 5.4, -7.65081, 14.989, 5.28956, 15.4624),
-"attribute_data": PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 224, 228, 63, 0, 160, 177, 192, 0, 224, 151, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 64, 61, 64, 0, 160, 177, 192, 0, 224, 178, 64, 0, 160, 243, 192, 0, 224, 178, 64, 0, 160, 243, 192, 0, 0, 210, 64, 0, 32, 235, 192, 0, 192, 255, 64, 0, 160, 164, 192, 0, 192, 255, 64, 0, 160, 164, 192, 0, 64, 144, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 224, 178, 64, 0, 160, 243, 192, 0, 192, 255, 64, 0, 160, 164, 192, 0, 0, 0, 0, 0, 0, 0, 0, 0, 224, 94, 192, 0, 160, 164, 192, 0, 192, 190, 191, 0, 96, 157, 192, 0, 192, 190, 191, 0, 96, 157, 192, 0, 64, 43, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 64, 133, 64, 0, 96, 157, 192, 0, 96, 214, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 32, 34, 64, 0, 96, 157, 192, 0, 192, 144, 64, 0, 160, 164, 192, 0, 192, 144, 64, 0, 160, 164, 192, 0, 128, 190, 64, 0, 32, 235, 192, 0, 224, 30, 65, 0, 0, 0, 0, 0, 224, 30, 65, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 192, 144, 64, 0, 160, 164, 192, 0, 0, 0, 0, 0, 0, 0, 0, 0, 96, 126, 64, 0, 32, 235, 192, 0, 64, 158, 64, 0, 160, 243, 192, 0, 64, 158, 64, 0, 160, 243, 192, 0, 160, 25, 65, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 32, 149, 64, 0, 160, 243, 192, 0, 128, 233, 64, 0, 160, 177, 192, 0, 128, 233, 64, 0, 160, 177, 192, 0, 64, 17, 65, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
-"format": 34359738391,
-"material": ExtResource("2"),
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 45,
-"vertex_data": PackedByteArray(0, 192, 146, 192, 0, 192, 172, 64, 0, 192, 143, 192, 0, 224, 194, 191, 0, 32, 20, 65, 0, 64, 175, 191, 0, 64, 202, 192, 0, 192, 172, 64, 0, 128, 158, 189, 0, 64, 202, 192, 0, 192, 172, 64, 0, 128, 158, 189, 0, 224, 194, 191, 0, 32, 20, 65, 0, 64, 175, 191, 0, 32, 187, 63, 0, 0, 43, 65, 0, 0, 101, 191, 0, 32, 187, 63, 0, 0, 43, 65, 0, 0, 101, 191, 0, 192, 6, 64, 0, 0, 40, 65, 0, 128, 18, 190, 0, 96, 15, 64, 0, 128, 15, 65, 0, 32, 254, 63, 0, 96, 15, 64, 0, 128, 15, 65, 0, 32, 254, 63, 0, 128, 50, 192, 0, 192, 172, 64, 0, 64, 46, 64, 0, 64, 202, 192, 0, 192, 172, 64, 0, 128, 158, 189, 0, 64, 202, 192, 0, 192, 172, 64, 0, 128, 158, 189, 0, 32, 187, 63, 0, 0, 43, 65, 0, 0, 101, 191, 0, 96, 15, 64, 0, 128, 15, 65, 0, 32, 254, 63, 0, 128, 50, 192, 0, 192, 172, 64, 0, 64, 46, 64, 0, 96, 15, 64, 0, 128, 15, 65, 0, 32, 254, 63, 0, 0, 119, 63, 0, 0, 13, 65, 0, 160, 97, 64, 0, 0, 119, 63, 0, 0, 13, 65, 0, 160, 97, 64, 0, 64, 138, 192, 0, 192, 172, 64, 0, 96, 157, 64, 0, 128, 50, 192, 0, 192, 172, 64, 0, 64, 46, 64, 0, 64, 138, 192, 0, 192, 172, 64, 0, 96, 157, 64, 0, 0, 119, 63, 0, 0, 13, 65, 0, 160, 97, 64, 0, 160, 220, 63, 0, 192, 172, 64, 0, 224, 249, 64, 0, 160, 220, 63, 0, 192, 172, 64, 0, 224, 249, 64, 0, 0, 119, 63, 0, 0, 13, 65, 0, 160, 97, 64, 0, 96, 15, 64, 0, 128, 15, 65, 0, 32, 254, 63, 0, 96, 15, 64, 0, 128, 15, 65, 0, 32, 254, 63, 0, 192, 6, 64, 0, 0, 40, 65, 0, 128, 18, 190, 0, 160, 10, 65, 0, 192, 172, 64, 0, 32, 54, 63, 0, 160, 10, 65, 0, 192, 172, 64, 0, 32, 54, 63, 0, 160, 220, 63, 0, 192, 172, 64, 0, 224, 249, 64, 0, 96, 15, 64, 0, 128, 15, 65, 0, 32, 254, 63, 0, 160, 10, 65, 0, 192, 172, 64, 0, 32, 54, 63, 0, 192, 6, 64, 0, 0, 40, 65, 0, 128, 18, 190, 0, 32, 187, 63, 0, 0, 43, 65, 0, 0, 101, 191, 0, 32, 187, 63, 0, 0, 43, 65, 0, 0, 101, 191, 0, 160, 123, 64, 0, 192, 172, 64, 0, 192, 244, 192, 0, 160, 10, 65, 0, 192, 172, 64, 0, 32, 54, 63, 0, 160, 123, 64, 0, 192, 172, 64, 0, 192, 244, 192, 0, 32, 187, 63, 0, 0, 43, 65, 0, 0, 101, 191, 0, 224, 194, 191, 0, 32, 20, 65, 0, 64, 175, 191, 0, 224, 194, 191, 0, 32, 20, 65, 0, 64, 175, 191, 0, 192, 146, 192, 0, 192, 172, 64, 0, 192, 143, 192, 0, 160, 123, 64, 0, 192, 172, 64, 0, 192, 244, 192, 24, 92, 255, 191, 0, 0, 0, 0, 24, 92, 255, 191, 0, 0, 0, 0, 24, 92, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 151, 199, 255, 191, 6, 0, 0, 0, 151, 199, 255, 191, 1, 0, 0, 0, 151, 199, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 162, 75, 255, 191, 0, 0, 0, 0, 218, 214, 255, 191, 0, 0, 0, 0, 218, 214, 255, 191, 0, 0, 0, 0, 218, 214, 255, 191, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 2, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 0, 0, 0, 0, 255, 255, 91, 224, 80, 238, 98, 78, 255, 255, 91, 224, 0, 0, 0, 0, 0, 0, 237, 232, 0, 0, 0, 0, 0, 0, 237, 232, 0, 0, 0, 0, 0, 0, 237, 232, 0, 0, 0, 0, 0, 0, 237, 232, 0, 0, 0, 0, 0, 0, 237, 232, 147, 194, 183, 185, 0, 0, 237, 232, 128, 1, 0, 0, 141, 34, 255, 191, 0, 0, 0, 0, 141, 34, 255, 191, 80, 164, 141, 67, 141, 34, 255, 191, 19, 0, 0, 0, 141, 34, 255, 191, 44, 0, 0, 0, 141, 34, 255, 191, 13, 0, 0, 0, 141, 34, 255, 191, 13, 0, 0, 0)
-}]
+[sub_resource type="ArrayMesh" id="ArrayMesh_p6yfy"]
 
 [sub_resource type="Sky" id="2"]
 radiance_size = 4
@@ -54,6 +35,11 @@ tracks/0/keys = {
 "values": []
 }
 
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_j7rou"]
+_data = {
+"Nouvelle animation": SubResource("4")
+}
+
 [sub_resource type="StandardMaterial3D" id="5"]
 albedo_color = Color(0.460938, 0.460938, 0.460938, 1)
 albedo_texture = ExtResource("4")
@@ -66,171 +52,46 @@ normal_texture = ExtResource("5")
 material = SubResource("5")
 size = Vector2(200, 200)
 
-[sub_resource type="Shader" id="7"]
-code = "shader_type spatial;
-
-uniform sampler2D splatmap;
-uniform sampler2D grass_albedo;
-uniform float grassres = 1;
-uniform sampler2D road_albedo;
-uniform sampler2D road_nm;
-uniform float roadres  = 1;
-uniform sampler2D dirt_albedo;
-uniform float dirtres  = 1;
-uniform sampler2D water_albedo;
-uniform float waterres = 1;
-uniform vec2 water_movement = vec2(0, 0);
-
-varying vec2 grass_uv;
-varying vec2 dirt_uv;
-varying vec2 road_uv;
-varying vec2 water_uv;
-
-void vertex() {
-	dirt_uv = UV*dirtres;
-	grass_uv = UV*grassres;
-	road_uv = UV*roadres;
-	water_uv = UV*waterres+mod(TIME*water_movement, vec2(1, 1));
-}
-
-void fragment() {
-	vec3 splat = texture(splatmap, UV).rgb;
-	
-	float grassval = splat.g;
-	float roadval = splat.r;
-	float waterval = splat.b;
-	float dirtval = max(0.0, 1.0-grassval-roadval-waterval);
-	
-	vec4 dirtcol = dirtval * texture(dirt_albedo, dirt_uv);
-	vec4 grasscol = grassval * texture(grass_albedo, dirt_uv);
-	vec4 roadcol = roadval * texture(road_albedo, road_uv);
-	vec4 watercol = waterval * texture(water_albedo, dirt_uv);
-	
-	vec3 color = (grasscol+roadcol+dirtcol+watercol).rgb;
-	vec3 normalmap = (texture(road_nm, road_uv).rgb-vec3(0.5, 0.5, 0.5)) * roadval + vec3(0.0, 0.0, -1.0) * (1.0 - roadval);
-	//normalmap = vec3(0.0, 0.0, -0.5);
-	
-	ALBEDO = color;
-	NORMALMAP = 0.5*normalize(normalmap)+vec3(0.5, 0.5, 0.5);
-	NORMALMAP_DEPTH = 1.0;
-	ROUGHNESS = 1.0-waterval;
-	METALLIC = 1.0;
-	SPECULAR = 1.0;
-}"
-
-[sub_resource type="ShaderMaterial" id="8"]
-render_priority = 0
-shader = SubResource("7")
-
-[node name="House" type="MeshInstance"]
+[node name="House" type="MeshInstance3D"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.644495, 0.307964, -1.00732)
-layers = 1
-material_override = null
 cast_shadow = 0
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
-mesh = SubResource("1")
-skeleton = NodePath("..")
-material/0 = null
-material/1 = null
+mesh = SubResource("ArrayMesh_p6yfy")
 script = ExtResource("3")
-_sections_unfolded = ["Geometry", "material"]
-roof_shape = 2
-polygon = PackedVector2Array(-4.58746, -4.49522, -6.32303, -0.0774043, -2.78942, 2.72415, -4.32077, 4.91921, 1.72371, 7.81156, 8.66599, 0.711494, 3.93262, -7.65081)
-height = 2
-level_height = 2.7
-window_width = 2.6
 wall_material = ExtResource("1")
-roof_angle = 44.0
 roof_material = ExtResource("2")
 
-[node name="Polygon2D" type="Polygon2D" parent="." index="0"]
+[node name="Polygon2D" type="Polygon2D" parent="."]
 position = Vector2(0, -0.263519)
 polygon = PackedVector2Array(-4.58746, -4.49522, -6.32303, -0.0774043, -2.78942, 2.72415, -4.32077, 4.91921, 1.72371, 7.81156, 8.66599, 0.711494, 3.93262, -7.65081)
-uv = PackedVector2Array()
-color = Color(1, 1, 1, 1)
-vertex_colors = PackedColorArray()
-offset = Vector2(0, 0)
-antialiased = false
-texture = null
-texture_offset = Vector2(0, 0)
-texture_scale = Vector2(1, 1)
-texture_rotation_degrees = 0.0
-invert_enable = false
-invert_border = 100.0
 
-[node name="Spatial" type="Spatial" parent="." index="1"]
+[node name="Spatial" type="Node3D" parent="."]
 transform = Transform3D(0.0627904, 0, 0.998028, 0, 1, 0, -0.998028, 0, 0.0627904, 0, 0, 0)
-_sections_unfolded = ["Transform"]
 
-[node name="Light" type="OmniLight" parent="Spatial" index="0"]
+[node name="Light" type="OmniLight3D" parent="Spatial"]
 transform = Transform3D(0.962521, 0, 0.271195, 0, 1, 0, -0.271195, 0, 0.962521, -3.45618, 8.05097, 9.96162)
-layers = 1
 light_color = Color(1, 0.969403, 0.878906, 1)
 light_energy = 16.0
-light_indirect_energy = 1.0
-light_negative = false
-light_specular = 0.5
 light_bake_mode = 1
-light_cull_mask = -1
 shadow_enabled = true
-shadow_color = Color(0, 0, 0, 1)
 shadow_bias = 0.5
-shadow_contact = 0.0
-shadow_reverse_cull_face = false
-editor_only = false
 omni_range = 32.4282
-omni_attenuation = 1.0
-omni_shadow_mode = 1
-omni_shadow_detail = 1
-_sections_unfolded = ["Editor", "Light", "Shadow", "Transform"]
 
-[node name="Camera" type="Camera" parent="." index="2"]
+[node name="Camera" type="Camera3D" parent="."]
 transform = Transform3D(-0.993462, 0, -0.114165, 0, 1, 0, 0.114165, 0, -0.993462, 0, 4.41849, -18.66)
-keep_aspect = 1
-cull_mask = 1048575
-environment = null
-h_offset = 0.0
-v_offset = 0.0
-doppler_tracking = 0
-projection = 0
-current = false
 fov = 65.0
-size = 1.0
 near = 0.1
 far = 100.0
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." index="3"]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("3")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="4"]
-root_node = NodePath("..")
-autoplay = ""
-playback_process_mode = 1
-playback_default_blend_time = 0.0
-playback_speed = 1.0
-"anims/Nouvelle animation" = SubResource("4")
-blend_times = []
-_sections_unfolded = ["Playback", "playback"]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_j7rou")
+}
 
-[node name="Ground" type="MeshInstance" parent="." index="5"]
+[node name="Ground" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.782834, 0.0314914, 0)
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = SubResource("6")
-skeleton = NodePath("..")
-material/0 = SubResource("8")
-_sections_unfolded = ["Transform", "material"]
 
 [connection signal="item_rect_changed" from="Polygon2D" to="." method="force_update"]

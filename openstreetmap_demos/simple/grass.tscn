@@ -6,7 +6,6 @@
 albedo_color = Color(0, 0.238281, 0.00372314, 1)
 metallic = 0.5
 
-[node name="MeshInstance" index="0" instance=ExtResource("1")]
-zone = 0
+[node name="MeshInstance" instance=ExtResource("1")]
 material = SubResource("1")
 height = 0.02

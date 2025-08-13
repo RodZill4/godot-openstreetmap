@@ -37,55 +37,18 @@ _surfaces = [{
 [sub_resource type="BoxShape3D" id="4"]
 size = Vector3(0.300958, 9.30072, 0.301008)
 
-[node name="StreetLamp" type="MeshInstance"]
+[node name="StreetLamp" type="MeshInstance3D"]
 _import_path = NodePath("Circle")
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = true
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = SubResource("3")
-skeleton = NodePath("..")
-material/0 = null
-material/1 = null
 
-[node name="SpotLight" type="SpotLight" parent="." index="0"]
+[node name="SpotLight" type="SpotLight3D" parent="."]
 transform = Transform3D(0.923306, -1.6788e-08, 0.384065, -0.384065, -4.0359e-08, 0.923306, 0, -1, -4.37114e-08, -0.898114, 9.0187, 0)
 visible = false
-layers = 1
-light_color = Color(1, 1, 1, 1)
-light_energy = 1.0
-light_indirect_energy = 1.0
-light_negative = false
-light_specular = 0.5
 light_bake_mode = 1
-light_cull_mask = -1
-shadow_enabled = false
-shadow_color = Color(0, 0, 0, 1)
 shadow_bias = 0.15
-shadow_contact = 0.0
-shadow_reverse_cull_face = false
-editor_only = false
-spot_range = 5.0
-spot_attenuation = 1.0
-spot_angle = 45.0
-spot_angle_attenuation = 1.0
 
-[node name="StaticBody" type="StaticBody" parent="." index="1"]
-input_ray_pickable = true
-input_capture_on_drag = false
-collision_layer = 1
-collision_mask = 1
-friction = 1.0
-bounce = 0.0
-constant_linear_velocity = Vector3(0, 0, 0)
-constant_angular_velocity = Vector3(0, 0, 0)
+[node name="StaticBody" type="StaticBody3D" parent="."]
 
-[node name="CollisionShape" type="CollisionShape" parent="StaticBody" index="0"]
+[node name="CollisionShape" type="CollisionShape3D" parent="StaticBody"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.61519, 0)
 shape = SubResource("4")
-disabled = false

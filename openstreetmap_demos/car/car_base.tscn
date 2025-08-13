@@ -267,267 +267,97 @@ _surfaces = [{
 [sub_resource type="BoxShape3D" id="17"]
 size = Vector3(1.16984, 0.765222, 2.8672)
 
-[node name="Car" type="VehicleBody"]
+[node name="Car" type="VehicleBody3D"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00169557, 0.222867, -0.0955184)
-input_ray_pickable = true
-input_capture_on_drag = false
-collision_layer = 1
-collision_mask = 1
-mode = 0
-mass = 40.0
-friction = 0.5
-bounce = 0.0
-gravity_scale = 1.0
-custom_integrator = false
-continuous_cd = false
-contacts_reported = 0
-contact_monitor = false
-sleeping = false
-can_sleep = true
-axis_lock_linear_x = false
-axis_lock_linear_y = false
-axis_lock_linear_z = false
-axis_lock_angular_x = false
-axis_lock_angular_y = false
-axis_lock_angular_z = false
-linear_velocity = Vector3(0, 0, 0)
-linear_damp = 0.0
-angular_velocity = Vector3(0, 0, 0)
-angular_damp = 0.0
 engine_force = 40.0
-brake = 0.0
-steering = 0.0
 script = ExtResource("1")
-_sections_unfolded = ["Angular", "Axis Lock", "Collision", "Linear", "Mass", "Motion"]
-max_engine_force = 40
 
-[node name="wheel1" type="VehicleWheel" parent="." index="0"]
+[node name="wheel1" type="VehicleWheel3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.18, 1.51)
 use_as_traction = true
 use_as_steering = true
-wheel_roll_influence = 0.1
 wheel_radius = 0.38
 wheel_rest_length = 0.1
-wheel_friction_slip = 10.5
 suspension_travel = 1.0
 suspension_stiffness = 40.0
-suspension_max_force = 6000.0
 damping_compression = 0.88
-damping_relaxation = 0.88
 
-[node name="wheel1" type="MeshInstance" parent="wheel1" index="0"]
+[node name="wheel1" type="MeshInstance3D" parent="wheel1"]
 _import_path = NodePath("BODY-vehicle/wheel4-wheel")
 transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, -0.204253, 0.00385511, 0.00410366)
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = SubResource("5")
-skeleton = NodePath("..")
-material/0 = null
-material/1 = null
-material/2 = null
-material/3 = null
 
-[node name="wheel2" type="VehicleWheel" parent="." index="1"]
+[node name="wheel2" type="VehicleWheel3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.18, -1.25)
 use_as_traction = true
-use_as_steering = false
-wheel_roll_influence = 0.1
 wheel_radius = 0.38
 wheel_rest_length = 0.1
-wheel_friction_slip = 10.5
 suspension_travel = 1.0
 suspension_stiffness = 40.0
-suspension_max_force = 6000.0
 damping_compression = 0.88
-damping_relaxation = 0.88
 
-[node name="wheel1" type="MeshInstance" parent="wheel2" index="0"]
+[node name="wheel1" type="MeshInstance3D" parent="wheel2"]
 _import_path = NodePath("BODY-vehicle/wheel4-wheel")
 transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, -0.204253, 0.00385511, 0.00410366)
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = SubResource("5")
-skeleton = NodePath("..")
-material/0 = null
-material/1 = null
-material/2 = null
-material/3 = null
 
-[node name="wheel3" type="VehicleWheel" parent="." index="2"]
+[node name="wheel3" type="VehicleWheel3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.18, 1.51)
 use_as_traction = true
 use_as_steering = true
-wheel_roll_influence = 0.1
 wheel_radius = 0.38
 wheel_rest_length = 0.1
-wheel_friction_slip = 10.5
 suspension_travel = 1.0
 suspension_stiffness = 40.0
-suspension_max_force = 6000.0
 damping_compression = 0.88
-damping_relaxation = 0.88
 
-[node name="wheel3" type="MeshInstance" parent="wheel3" index="0"]
+[node name="wheel3" type="MeshInstance3D" parent="wheel3"]
 _import_path = NodePath("BODY-vehicle/wheel4-wheel")
 transform = Transform3D(-0.3, -4.52987e-08, 9.3703e-21, -4.52987e-08, 0.3, -4.52987e-08, 6.83991e-15, -4.52987e-08, -0.3, 0.201977, 0.00385511, 0.00410366)
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = SubResource("5")
-skeleton = NodePath("..")
-material/0 = null
-material/1 = null
-material/2 = null
-material/3 = null
 
-[node name="wheel4" type="VehicleWheel" parent="." index="3"]
+[node name="wheel4" type="VehicleWheel3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.18, -1.25)
 use_as_traction = true
-use_as_steering = false
-wheel_roll_influence = 0.1
 wheel_radius = 0.38
 wheel_rest_length = 0.1
-wheel_friction_slip = 10.5
 suspension_travel = 1.0
 suspension_stiffness = 40.0
-suspension_max_force = 6000.0
 damping_compression = 0.88
-damping_relaxation = 0.88
 
-[node name="wheel4" type="MeshInstance" parent="wheel4" index="0"]
+[node name="wheel4" type="MeshInstance3D" parent="wheel4"]
 _import_path = NodePath("BODY-vehicle/wheel4-wheel")
 transform = Transform3D(-0.3, -4.52987e-08, 9.3703e-21, -4.52987e-08, 0.3, -4.52987e-08, 6.83991e-15, -4.52987e-08, -0.3, 0.201977, 0.00385511, 0.00410366)
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = SubResource("5")
-skeleton = NodePath("..")
-material/0 = null
-material/1 = null
-material/2 = null
-material/3 = null
 
-[node name="Body" type="MeshInstance" parent="." index="4"]
+[node name="Body" type="MeshInstance3D" parent="."]
 _import_path = NodePath("BODY-vehicle")
 transform = Transform3D(0.3, 0, 0, 0, -1.31134e-08, -0.3, 0, 0.3, -1.31134e-08, 0, 0.718526, 0.108211)
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = SubResource("16")
-skeleton = NodePath("..")
-material/0 = null
-material/1 = null
-material/2 = null
-material/3 = null
-material/4 = null
-material/5 = null
-material/6 = null
-material/7 = null
-material/8 = null
-material/9 = null
-material/10 = null
 
-[node name="CollisionShape" type="CollisionShape" parent="." index="5"]
+[node name="CollisionShape" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0240375, 0.655337, 0.0975729)
 shape = SubResource("17")
-disabled = false
 
-[node name="cambase" type="Spatial" parent="." index="6"]
+[node name="cambase" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.97449, 0)
 
-[node name="Camera" type="Camera" parent="cambase" index="0"]
+[node name="Camera" type="Camera3D" parent="cambase"]
 transform = Transform3D(-0.709652, -0.170177, 0.683691, -2.11161e-08, 0.970391, 0.241539, -0.704552, 0.171409, -0.68864, 3.44908, 2.03236, -4.39379)
-keep_aspect = 1
-cull_mask = 1048575
-environment = null
-h_offset = 0.0
-v_offset = 0.0
-doppler_tracking = 0
-projection = 0
 current = true
 fov = 60.0
-size = 1.0
 near = 1.0
 far = 500.0
 script = ExtResource("2")
-min_distance = 0.5
-max_distance = 4.0
-angle_v_adjust = 0.0
-autoturn_ray_aperture = 25
-autoturn_speed = 50
 
-[node name="SpotLight" type="SpotLight" parent="." index="7"]
+[node name="SpotLight" type="SpotLight3D" parent="."]
 transform = Transform3D(-1, 8.74228e-08, 0, 8.56696e-08, 0.979947, 0.199259, 1.74199e-08, 0.199259, -0.979947, 0.0242163, 0.171536, 1.42032)
 visible = false
-layers = 1
-light_color = Color(1, 1, 1, 1)
-light_energy = 1.0
-light_indirect_energy = 1.0
-light_negative = false
-light_specular = 0.5
 light_bake_mode = 1
-light_cull_mask = -1
-shadow_enabled = false
-shadow_color = Color(0, 0, 0, 1)
 shadow_bias = 0.15
-shadow_contact = 0.0
-shadow_reverse_cull_face = false
-editor_only = false
-spot_range = 5.0
-spot_attenuation = 1.0
-spot_angle = 45.0
-spot_angle_attenuation = 1.0
 
-[node name="BackLights" type="SpotLight" parent="." index="8"]
+[node name="BackLights" type="SpotLight3D" parent="."]
 transform = Transform3D(1, 0, 1.74846e-07, 0, 1, 0, -1.74846e-07, 0, 1, 0.011222, 0.466041, -2.29261)
 visible = false
-layers = 1
-light_color = Color(1, 1, 1, 1)
-light_energy = 1.0
-light_indirect_energy = 1.0
-light_negative = false
-light_specular = 0.5
 light_bake_mode = 1
-light_cull_mask = -1
-shadow_enabled = false
-shadow_color = Color(0, 0, 0, 1)
 shadow_bias = 0.15
-shadow_contact = 0.0
-shadow_reverse_cull_face = false
-editor_only = false
-spot_range = 5.0
-spot_attenuation = 1.0
-spot_angle = 45.0
-spot_angle_attenuation = 1.0

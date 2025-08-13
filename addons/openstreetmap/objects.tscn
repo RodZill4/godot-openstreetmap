@@ -2,8 +2,5 @@
 
 [ext_resource type="Script" path="res://addons/openstreetmap/objects.gd" id="1"]
 
-[node name="Spatial" type="Spatial"]
+[node name="Spatial" type="Node3D"]
 script = ExtResource("1")
-_sections_unfolded = ["Transform"]
-object_type = 0
-model = null

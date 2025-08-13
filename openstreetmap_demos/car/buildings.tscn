@@ -1,8 +1,8 @@
 [gd_scene load_steps=5 format=3 uid="uid://bf78iekdcpriy"]
 
 [ext_resource type="PackedScene" uid="uid://dr6a37x6po0ff" path="res://addons/openstreetmap/buildings.tscn" id="1"]
-[ext_resource type="Material" path="res://openstreetmap_demos/car/materials/mat_building_roof.tres" id="9"]
-[ext_resource type="Material" path="res://openstreetmap_demos/car/materials/mat_house_roof.tres" id="10"]
+[ext_resource type="Material" uid="uid://ckr0lmbytkfe3" path="res://openstreetmap_demos/car/materials/mat_building_roof.tres" id="9"]
+[ext_resource type="Material" uid="uid://bep82fvgrkbff" path="res://openstreetmap_demos/car/materials/mat_house_roof.tres" id="10"]
 
 [sub_resource type="ShaderMaterial" id="2"]
 

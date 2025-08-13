@@ -5,24 +5,7 @@ resource_local_to_scene = false
 resource_name = "Plane"
 lightmap_size_hint = Vector2i(0, 0)
 
-[node name="Door" type="MeshInstance"]
+[node name="Door" type="MeshInstance3D"]
 _import_path = NodePath("Door")
-_import_transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.000916936, 0.01155, -0.00442558)
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.000916936, 0.01155, -0.00442558)
-layers = 1
-geometry/visible = true
-material_override = null
-cast_shadow = 1
-geometry/receive_shadows = true
-geometry/range_begin = 0.0
-geometry/range_end = 0.0
-extra_cull_margin = 0.0
-use_as_billboard = false
-use_as_y_billboard = false
-use_depth_scale = false
-visible_in_all_rooms = false
-use_in_baked_light = true
-geometry/baked_light_tex_id = 0
 mesh = SubResource("2")
-skeleton = NodePath("..")
-material/0 = null

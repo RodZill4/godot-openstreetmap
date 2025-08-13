@@ -1,62 +1,17 @@
-[gd_scene load_steps=9 format=3 uid="uid://djw07aagjhlgx"]
+[gd_scene load_steps=3 format=3 uid="uid://djw07aagjhlgx"]
 
 [ext_resource type="ArrayMesh" uid="uid://nfd8p2awk4g4" path="res://openstreetmap_demos/car/objects/foliage/tree_pine.tres" id="1"]
-[ext_resource type="Texture2D" uid="uid://bm8ixsh66nt0u" path="res://openstreetmap_demos/car/objects/foliage/Bark_Tile.jpg" id="2"]
-[ext_resource type="Texture2D" uid="uid://byjwww15wy8n" path="res://openstreetmap_demos/car/objects/foliage/Bark_normal.png" id="3"]
-[ext_resource type="Texture2D" uid="uid://1nfb86thnbw8" path="res://openstreetmap_demos/car/objects/foliage/pine-c.png" id="4"]
-[ext_resource type="Texture2D" uid="uid://dbvqhlf02ne8h" path="res://openstreetmap_demos/car/objects/foliage/pine-n.png" id="5"]
-
-[sub_resource type="StandardMaterial3D" id="3"]
-resource_name = "Bark_rough"
-cull_mode = 2
-albedo_texture = ExtResource("2")
-roughness = 0.578584
-normal_enabled = true
-normal_texture = ExtResource("3")
-
-[sub_resource type="StandardMaterial3D" id="2"]
-resource_name = "leaf_pine"
-transparency = 1
-cull_mode = 2
-albedo_texture = ExtResource("4")
-metallic = 0.5
-roughness = 0.542695
-normal_enabled = true
-normal_texture = ExtResource("5")
 
 [sub_resource type="CapsuleShape3D" id="4"]
 radius = 0.30831
 height = 6.0206
 
-[node name="Tree" type="StaticBody" index="0"]
-input_ray_pickable = true
-input_capture_on_drag = false
-collision_layer = 1
-collision_mask = 1
-friction = 1.0
-bounce = 0.0
-constant_linear_velocity = Vector3(0, 0, 0)
-constant_angular_velocity = Vector3(0, 0, 0)
+[node name="Tree" type="StaticBody3D"]
 
-[node name="MeshInstance" type="MeshInstance" parent="." index="0"]
+[node name="MeshInstance" type="MeshInstance3D" parent="."]
 transform = Transform3D(1.42744, 0.288887, -0.431646, -0.259987, 1.49025, 0.137606, 0.449645, -0.0554331, 1.44987, 0, -0.114573, 0)
-layers = 1
-material_override = null
-cast_shadow = 1
-extra_cull_margin = 0.0
-use_in_baked_light = false
-lod_min_distance = 0.0
-lod_min_hysteresis = 0.0
-lod_max_distance = 0.0
-lod_max_hysteresis = 0.0
 mesh = ExtResource("1")
-skeleton = NodePath("..")
-material/0 = SubResource("3")
-material/1 = SubResource("2")
-_sections_unfolded = ["Transform", "material"]
 
-[node name="CollisionShape" type="CollisionShape" parent="." index="1"]
+[node name="CollisionShape" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 2.98259, 0)
 shape = SubResource("4")
-disabled = false
-_sections_unfolded = ["Transform"]

@@ -4,9 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://3iuepuya8jhv" path="res://addons/openstreetmap/map.tscn" id="2"]
 [ext_resource type="PackedScene" uid="uid://bf78iekdcpriy" path="res://openstreetmap_demos/car/buildings.tscn" id="3"]
 [ext_resource type="PackedScene" uid="uid://bhl2mmd6cinxp" path="res://openstreetmap_demos/car/ground.tscn" id="4"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/car/trees.tscn" id="5"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/simple/objects/fountain.tscn" id="6"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/simple/post_boxes.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://3d3aam7ovf43" path="res://openstreetmap_demos/car/trees.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://bo7cj51pky4cx" path="res://openstreetmap_demos/simple/objects/fountain.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bghgcp6rovd8x" path="res://openstreetmap_demos/simple/post_boxes.tscn" id="7"]
 [ext_resource type="PackedScene" uid="uid://cbaoohv7sgp8q" path="res://openstreetmap_demos/car/grass.tscn" id="8"]
 [ext_resource type="PackedScene" uid="uid://bf1o568crc2cp" path="res://openstreetmap_demos/car/collider.tscn" id="9"]
 [ext_resource type="PackedScene" uid="uid://bqn2ivynqpg1" path="res://openstreetmap_demos/car/car_base.tscn" id="10"]
@@ -26,7 +26,7 @@ ambient_light_energy = 0.2
 [sub_resource type="PhysicsMaterial" id="3"]
 friction = 0.5
 
-[node name="Spatial" type="Spatial"]
+[node name="Spatial" type="Node3D"]
 script = ExtResource("1")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
@@ -35,7 +35,7 @@ environment = SubResource("2")
 [node name="Map" parent="." instance=ExtResource("2")]
 map_objects = [ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9")]
 
-[node name="DirectionalLight" type="DirectionalLight" parent="."]
+[node name="DirectionalLight" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.325859, 0.945418, 0, -0.945418, 0.325859, 0, 39.6899, 0.910561)
 
 [node name="Car" parent="." instance=ExtResource("10")]
@@ -46,5 +46,5 @@ engine_force = 0.0
 
 [node name="Locations" parent="." instance=ExtResource("12")]
 
-[connection signal="new_location" from="Locations" to="Car" method="teleport"]
 [connection signal="new_location" from="Locations" to="." method="teleport"]
+[connection signal="new_location" from="Locations" to="Car" method="teleport"]

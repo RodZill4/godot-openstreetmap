@@ -2,4 +2,4 @@
 
 [ext_resource type="PackedScene" uid="uid://cn7qug5aj6dky" path="res://addons/openstreetmap/collider.tscn" id="1"]
 
-[node name="Collider" index="0" instance=ExtResource("1")]
+[node name="Collider" instance=ExtResource("1")]

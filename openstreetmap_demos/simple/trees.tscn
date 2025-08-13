@@ -3,5 +3,5 @@
 [ext_resource type="PackedScene" uid="uid://bqyssfmrwdmpa" path="res://addons/openstreetmap/multi_mesh.tscn" id="1"]
 [ext_resource type="ArrayMesh" uid="uid://0a231fyc3wq5" path="res://openstreetmap_demos/simple/objects/tree.tres" id="2"]
 
-[node name="MultiMesh" index="0" instance=ExtResource("1")]
+[node name="MultiMesh" instance=ExtResource("1")]
 mesh = ExtResource("2")
