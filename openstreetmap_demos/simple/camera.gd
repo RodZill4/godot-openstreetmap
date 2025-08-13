@@ -1,7 +1,7 @@
 extends Node3D
 
-@onready var rotate_y = get_node("RotateY")
-@onready var rotate_x = get_node("RotateY/RotateX")
+@onready var rotate_y_node = get_node("RotateY")
+@onready var rotate_x_node = get_node("RotateY/RotateX")
 @onready var camera = get_node("RotateY/RotateX/Camera")
 var moving = false
 var target_pos = Vector3(0, 0, 0)
@@ -36,11 +36,11 @@ func set_zoom(z):
 	camera.set_perspective(60, zoom, zoom*750)
 
 func rotate_camera(rx, ry):
-	var r = rotate_y.get_rotation()
-	rotate_y.set_rotation(Vector3(r.x, r.y+ry, r.z))
-	r = rotate_x.get_rotation()
+	var r = rotate_y_node.get_rotation()
+	rotate_y_node.set_rotation(Vector3(r.x, r.y+ry, r.z))
+	r = rotate_x_node.get_rotation()
 	var angle = max(0, min(1.25, r.x-0.004*rx))
-	rotate_x.set_rotation(Vector3(angle, r.y, r.z))
+	rotate_x_node.set_rotation(Vector3(angle, r.y, r.z))
 	camera.set_position(zoom * Vector3(0, 100-62*angle*angle, 0))
 
 func _input(event):
@@ -78,7 +78,7 @@ func _physics_process(delta):
 		if Input.is_action_pressed("ui_down"):
 			translate_y += 1
 		if translate_x != 0 || translate_y != 0:
-			var direction = 50*Vector2(translate_x, translate_y).rotated(rotate_y.get_rotation().y)
+			var direction = 50*Vector2(translate_x, translate_y).rotated(rotate_y_node.get_rotation().y)
 #			if Input.is_action_pressed("run"):
 #				direction *= 3
 			set_position(get_position()+delta*Vector3(direction.x, 0, direction.y))

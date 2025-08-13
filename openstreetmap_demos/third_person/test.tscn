@@ -3,17 +3,17 @@
 [ext_resource type="Script" path="res://openstreetmap_demos/simple/test.gd" id="1"]
 [ext_resource type="PackedScene" uid="uid://3iuepuya8jhv" path="res://addons/openstreetmap/map.tscn" id="2"]
 [ext_resource type="PackedScene" uid="uid://kwiejfkma0kj" path="res://openstreetmap_demos/third_person/buildings.tscn" id="3"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/third_person/ground.tscn" id="4"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/third_person/trees.tscn" id="5"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/simple/objects/fountain.tscn" id="6"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/simple/post_boxes.tscn" id="7"]
-[ext_resource type="PackedScene" path="res://addons/openstreetmap/collider.tscn" id="8"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/third_person/roads.tscn" id="9"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/third_person/road_sides.tscn" id="10"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/third_person/grass.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://cfmu525kvjher" path="res://openstreetmap_demos/third_person/ground.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://cabq45enl8qbv" path="res://openstreetmap_demos/third_person/trees.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://bo7cj51pky4cx" path="res://openstreetmap_demos/simple/objects/fountain.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bghgcp6rovd8x" path="res://openstreetmap_demos/simple/post_boxes.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://cn7qug5aj6dky" path="res://addons/openstreetmap/collider.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://bryasug6at0un" path="res://openstreetmap_demos/third_person/roads.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://dxiudmjttiutg" path="res://openstreetmap_demos/third_person/road_sides.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://c2syui3pwo4le" path="res://openstreetmap_demos/third_person/grass.tscn" id="11"]
 [ext_resource type="PackedScene" uid="uid://bwn11q77t1244" path="res://openstreetmap_demos/demo_interface.tscn" id="12"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/third_person/player.tscn" id="13"]
-[ext_resource type="PackedScene" path="res://openstreetmap_demos/third_person/camera.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://b8xklf7os47l6" path="res://openstreetmap_demos/third_person/player.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://2c4j1ehrj6p4" path="res://openstreetmap_demos/third_person/camera.tscn" id="14"]
 [ext_resource type="PackedScene" uid="uid://lecy11mwj2sp" path="res://openstreetmap_demos/locations.tscn" id="15"]
 
 [sub_resource type="Sky" id="1"]
@@ -49,7 +49,6 @@ run_speed = 10.0
 [node name="Camera" parent="." instance=ExtResource("14")]
 transform = Transform3D(1, 0, 0, 0, 0.971198, 0.238271, 0, -0.238271, 0.971198, -0.108749, 1.64307, 5.51482)
 environment = null
-align = 0.0
 
 [node name="Locations" parent="." instance=ExtResource("15")]
 

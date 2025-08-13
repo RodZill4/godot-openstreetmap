@@ -1,11 +1,11 @@
 [gd_resource type="ShaderMaterial" load_steps=8 format=3 uid="uid://54grrpl2ri7k"]
 
-[ext_resource type="Texture2D" uid="uid://cogyhjkj38re" path="res://addons/openstreetmap/textures/MarekGrassDehydrated0001.jpg" id="1_a28f0"]
-[ext_resource type="Texture2D" uid="uid://ckgyly4i00k23" path="res://addons/openstreetmap/textures/600px-MarekGrasMoos0001.jpg" id="2_fc85a"]
-[ext_resource type="Texture2D" uid="uid://cinktiatmtrbv" path="res://addons/openstreetmap/textures/MarekFootway0005.jpg" id="3_bcvxu"]
-[ext_resource type="Texture2D" uid="uid://cl5e0pbdkdty2" path="res://addons/openstreetmap/textures/177_norm.JPG" id="4_d4aic"]
-[ext_resource type="Texture2D" uid="uid://me7c27i3xi0d" path="res://addons/openstreetmap/textures/splatmap.png" id="5_rr3tf"]
-[ext_resource type="Texture2D" uid="uid://drgs2ii3edicf" path="res://openstreetmap_demos/car/materials/water1.jpg" id="6_0cqse"]
+[ext_resource type="Texture2D" uid="uid://bynp8m08pexfw" path="res://addons/openstreetmap/textures/MarekGrassDehydrated0001.jpg" id="1_a28f0"]
+[ext_resource type="Texture2D" uid="uid://cnk72sb1o04c6" path="res://addons/openstreetmap/textures/600px-MarekGrasMoos0001.jpg" id="2_fc85a"]
+[ext_resource type="Texture2D" uid="uid://bggddnn6afkh0" path="res://addons/openstreetmap/textures/MarekFootway0005.jpg" id="3_bcvxu"]
+[ext_resource type="Texture2D" uid="uid://bgpyd48a7keqb" path="res://addons/openstreetmap/textures/177_norm.JPG" id="4_d4aic"]
+[ext_resource type="Texture2D" uid="uid://6mlewexme05r" path="res://addons/openstreetmap/textures/splatmap.png" id="5_rr3tf"]
+[ext_resource type="Texture2D" uid="uid://b7nt5m4usyrqv" path="res://openstreetmap_demos/car/materials/water1.jpg" id="6_0cqse"]
 
 [sub_resource type="Shader" id="1"]
 code = "shader_type spatial;

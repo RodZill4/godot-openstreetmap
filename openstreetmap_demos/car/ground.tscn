@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://bhl2mmd6cinxp"]
 
-[ext_resource type="PackedScene" path="res://addons/openstreetmap/ground.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bk4kr72r4mwat" path="res://addons/openstreetmap/ground.tscn" id="1"]
 
 [node name="Ground" instance=ExtResource("1")]
 cast_shadow = 0

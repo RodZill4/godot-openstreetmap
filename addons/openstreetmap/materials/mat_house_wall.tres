@@ -1,11 +1,11 @@
 [gd_resource type="StandardMaterial3D" load_steps=7 format=3 uid="uid://c7ec3m6e3i8ya"]
 
-[ext_resource type="Texture2D" uid="uid://ecgy7imx4ubr" path="res://openstreetmap_demos/car/materials/MarekCompositeWall00003.png" id="1"]
-[ext_resource type="Texture2D" uid="uid://c4cgdl2kf8pmk" path="res://openstreetmap_demos/car/materials/244.jpg" id="2"]
-[ext_resource type="Texture2D" uid="uid://drec28v2kigy5" path="res://openstreetmap_demos/car/materials/MarekCompositeWall00003_mask.png" id="3"]
-[ext_resource type="Texture2D" uid="uid://chxvcv3uslyki" path="res://openstreetmap_demos/car/materials/244_norm.jpg" id="4"]
-[ext_resource type="Texture2D" uid="uid://brraxjmdrpbe3" path="res://openstreetmap_demos/car/materials/MarekCompositeWall00003_nm.png" id="5"]
-[ext_resource type="Texture2D" uid="uid://clxyq7eo0hwag" path="res://openstreetmap_demos/car/materials/MarekCompositeWall00003_roughness.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://y4n758fgfi75" path="res://openstreetmap_demos/car/materials/MarekCompositeWall00003.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://d4lmr8dj2y8uy" path="res://openstreetmap_demos/car/materials/244.jpg" id="2"]
+[ext_resource type="Texture2D" uid="uid://dcxptei3424k6" path="res://openstreetmap_demos/car/materials/MarekCompositeWall00003_mask.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://brhkxcpgmyk7l" path="res://openstreetmap_demos/car/materials/244_norm.jpg" id="4"]
+[ext_resource type="Texture2D" uid="uid://hrg2rl8wwcwl" path="res://openstreetmap_demos/car/materials/MarekCompositeWall00003_nm.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c68kyhj00uao0" path="res://openstreetmap_demos/car/materials/MarekCompositeWall00003_roughness.png" id="6"]
 
 [resource]
 diffuse_mode = 2
