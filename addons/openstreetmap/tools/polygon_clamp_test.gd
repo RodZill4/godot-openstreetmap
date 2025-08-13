@@ -18,7 +18,7 @@ func intersect_line_with_edge(p1, p2, e):
 func _draw():
 	var geometry = preload("res://addons/openstreetmap/global/geometry.gd")
 	var rect_node = get_node("rect")
-	var rect = rect_node.get_shape().get_extents()
+	var rect = rect_node.get_shape().get_size() / 2
 	rect = rect_node.get_transform().xform(Rect2(-rect, 2*rect))
 	var output = geometry.clamp_polygon(get_polygon(), rect)
 	if output != null:
