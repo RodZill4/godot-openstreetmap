@@ -10,6 +10,6 @@ func _ready():
 	pass
 
 func anim(a):
-	var anim = $"Human Armature/AnimationPlayer"
-	if anim.current_animation != a:
-		anim.play(a)
+	var anim_player = $"Human Armature/AnimationPlayer"
+	if anim_player.current_animation != a:
+		anim_player.play(a)
